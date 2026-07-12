@@ -14,3 +14,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am Diniso
+A BSc IT graduate (Richfield Graduate Institute of Technology, Durban) building full-stack, AI-intergrated, mobile and desktop applications end-to-end design.
+
+
+---
+
+### Featured Projects
+
+**
+
+
+---
+
+### Languages and Tools
+
+
+
+
