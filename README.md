@@ -15,11 +15,24 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am Diniso
-A BSc IT graduate (Richfield Graduate Institute of Technology, Durban) building full-stack, AI-intergrated, mobile and desktop applications end-to-end design.
+I am a BSc Information Technology graduate from Richfield Graduate Institute of Technology, Durban, passionate about designing, developing and deploying end-to-end software solutions.
 
-- Currently im building Quest_code, Quest_afrikaans. Two full-stack apps with AI and LLM features baked in.
-- Also building an Android PDF utility, a full-stack LMS, a C++ desktop media player as well as an AI intergrated business recommendation dashboard.
+I build applications across web, mobile and desktop platforms, with a particular interest in integrating AI and LLM technologies into practical, user-focused products I would have valued growing up.
+
+I enjoy working across the entire development lifecycle, from designing interfaces and building backend systems to database management, API integration and application development.
+
+---
+
+### What I am currently Building
+
+- Quest_code - An AI-powered coding evaluation platform that generates debugging challenges and evaluates user solutions.
+- Quest_afrikaans - An AI-powered Afrikaans learning platform featuring interactive lessons and pronounciation assessment. 
+- Android PDF utility - A mobile application for PDF manipulation, document processing and Word-to-PDF conversion.
+- Business Recommendation Dashboard - An AI-integrated analytics platform that transforms uploaded CSV and Excel data into visualisations and actionable recommendations.
+- Learner Management System - A full-stack learning platform supporting students, lecturers and administrators,
+- C++ Media Player - A desktop media player developed using Win32 API and Windows Media Foundation.
+
+  
 - Reach me: dinisogwabeni@gmail.com - [LinkedIn](https://linkedin.com/in/dinisogwabeni)
 
 ---
@@ -27,15 +40,15 @@ A BSc IT graduate (Richfield Graduate Institute of Technology, Durban) building 
 ### Featured Projects
 
 **[Quest_code](https://github.com/Diniso-G/quest_code)**
-AI-powered coding education platform- generates realistic buggy-code challenges and grades user fixes via LLM.
+An AI-powered coding education platform that generates realistic buggy-code challenges and grades user fixes via LLM integration.
 `Python` `FastAPI` `React` `SQLAlchemy` `Gemini` `API` `JWT`
 
 **[Quest_afrikaans](https://github.com/Diniso-G/quest_afrikaans)**
-AI-powered Afrikaans language education platform- lesson content, pronounciation scoring pipeline.
+An AI-powered Afrikaans language learning platform featuring lesson content, interactive learning experiences and a pronunciation scoring pipeline.
 `Python` `FastAPI` `React` `SQLAlchemy` `Gemini` `API` `JWT`
 
 **[Business_dashboard](https://github.com/Diniso-G/Business_dashboard)**
-AI-powered data analyst that provides recommendation after uploading csv or excel file. It also displays charts from the uploaded data.
+An AI-powered business analytics platform that processes uploaded CSV and Excel files, generates data visualisations and provides recommendations based on the uploaded datasets.
 `Python` `FastAPI` `React` `SQLAlchemy` `Gemini` `API` `JWT`
 
 **[Media_Player](https://github.com/Diniso-G/Media_Player)**
@@ -43,7 +56,7 @@ A fully functional desktop media player built from scratch using C++, the Win32 
 `C++` `WIN32` `API` `Windows Media Foundation` `GDI`
 
 **[LMS](https://github.com/Diniso-G/lms)**
-A full-stack learning management system built as a portfolio project. The system allows students, lecturers and administrators to interact with courses through role-based access control.
+A full-stack learning management system built for students, lecturers and administrators to interact with courses through role-based access control.
 `React` `Node.js` `JavaScript` `MySQL` `JWT`
 
 **[pdf_utility](https://github.com/Diniso-G/pdf_utility)**
@@ -52,17 +65,72 @@ A mobile focused Android PDF Utility application that allows users to select, pr
 
 ---
 
-### Languages and Tools
+## Languages and Tools
+
+### Programming Languages
 
 - **Python**
 - **Java**
 - **JavaScript**
 - **C++**
+
+### Frontend Development
+  
 - **React**
-- **Android Studio**
-- **Git**
+- **HTML**
+- **CSS**
+
+### Backend Development
+
+- **FastAPI**
+- **Node.js**
+- **REST APIs**
+- **JWT Authentication**
+- **Vite.js**
+
+### Databases
+
 - **MySQL**
+- **SQLAlchemy**
+
+### Mobile and Desktop Development
+
+- **Android Studio**
+- **Win32 API**
+- **Windows Media Foundation**
+
+### AI and Machine Learning
+
+- **LLM Integration**
+- **Gemini API**
+- **AI-powered applications**
+- **Machine Learning**
+
+### Development Tools
+
+- **Git**
+- **GitHub**
+- **VS Code**
 
 ---
 
-Diniso Gwabeni
+## Areas of Intrest
+
+- Full-Stack Application Development
+- Artificial Intelligence and LLM Integration
+- Machine Learning Applications
+- Mobile Application Development
+- Desktop Software Engineering
+- Data Analytics and Visualisation
+- Software Architecture and System Design
+
+---
+
+## Contacts
+
+Reach me: dinisogwabeni@gmail.com - [LinkedIn](https://linkedin.com/in/dinisogwabeni)
+
+---
+Building software, solving problems and continuously learning.
+
+**Diniso Gwabeni**
