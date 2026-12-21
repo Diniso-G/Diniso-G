@@ -21,23 +21,13 @@ I build applications across web, mobile and desktop platforms, with a particular
 
 I enjoy working across the entire development lifecycle, from designing interfaces and building backend systems to database management, API integration and application development.
 
----
-
-### What I am currently Building
-
-- Quest_code - An AI-powered coding evaluation platform that generates debugging challenges and evaluates user solutions.
-- Quest_afrikaans - An AI-powered Afrikaans learning platform featuring interactive lessons and pronounciation assessment. 
-- Android PDF utility - A mobile application for PDF manipulation, document processing and Word-to-PDF conversion.
-- Business Recommendation Dashboard - An AI-integrated analytics platform that transforms uploaded CSV and Excel data into visualisations and actionable recommendations.
-- Learner Management System - A full-stack learning platform supporting students, lecturers and administrators,
-- C++ Media Player - A desktop media player developed using Win32 API and Windows Media Foundation.
-
-  
-- Reach me: dinisogwabeni@gmail.com - [LinkedIn](https://linkedin.com/in/dinisogwabeni)
+**Portfolio:** [Visit My Portfolio]https://diniso-g.github.io/PortfolioWebSite/)
 
 ---
 
-### Featured Projects
+## Featured Projects
+
+### AI and Full-Stack Development
 
 **[Quest_code](https://github.com/Diniso-G/quest_code)**
 An AI-powered coding education platform that generates realistic buggy-code challenges and grades user fixes via LLM integration.
@@ -51,17 +41,42 @@ An AI-powered Afrikaans language learning platform featuring lesson content, int
 An AI-powered business analytics platform that processes uploaded CSV and Excel files, generates data visualisations and provides recommendations based on the uploaded datasets.
 `Python` `FastAPI` `React` `SQLAlchemy` `Gemini` `API` `JWT`
 
-**[Media_Player](https://github.com/Diniso-G/Media_Player)**
-A fully functional desktop media player built from scratch using C++, the Win32 API, and Windows Media Foundation. Designed with a custom dark-themed UI nad support for multiple media formats.
-`C++` `WIN32` `API` `Windows Media Foundation` `GDI`
-
 **[LMS](https://github.com/Diniso-G/lms)**
 A full-stack learning management system built for students, lecturers and administrators to interact with courses through role-based access control.
 `React` `Node.js` `JavaScript` `MySQL` `JWT`
 
+### Mobile and Application Development
+
+**[Student Score Tracker](https://github.com/Diniso-G/Student_Score_Tracker)**
+An Android application designed to help learners keep track of their marks and remind them of upcoming tests or assignment deadlines.
+`AndroidStudio` `Java` 
+
 **[pdf_utility](https://github.com/Diniso-G/pdf_utility)**
 A mobile focused Android PDF Utility application that allows users to select, process and view PDF files. The app uses a **hybrid architecture**, core PDF operations run entirely on device for speed and offline reliability. While Word-to-Pdf conversion is handled by a backend server. 
 `Android Studio` `Node.js` `Java` `Multer` `PDFBOX-Android`
+
+### Desktop Development
+
+**[Media_Player](https://github.com/Diniso-G/Media_Player)**
+A fully functional desktop media player built from scratch using C++, the Win32 API, and Windows Media Foundation. Designed with a custom dark-themed UI nad support for multiple media formats.
+`C++` `WIN32` `API` `Windows Media Foundation` `GDI`
+
+### Additional Projects
+
+**[Handwriting Converter](https://github.com/Diniso-G/Machine-Learning-Handwritten-transcripber)**
+
+A machine learning handwriting digitisation project focused on converting handwritten documents into editable digital text and supporting document processing.
+`Python` `OCR` `Machine Learning` `Computer Vision`
+
+**[SA CitySim](https://github.com/Diniso-G/SA-CitySim)**
+
+A software simulation app that tracks different scenario effects on an average South African city over time.
+`C++` `JavaScript`
+
+**[Developer Portfolio](https://github.com/Diniso-G/PortfolioWebSite)**
+
+My personal interactive portfolio showcasing my software development projects, technical interests and creative experiments through immersive visual experiences.
+`CSS` `JavaScript` `HTML` `Three.js` `C++` `WebAssembly`
 
 ---
 
@@ -79,6 +94,7 @@ A mobile focused Android PDF Utility application that allows users to select, pr
 - **React**
 - **HTML**
 - **CSS**
+- **Vite**
 
 ### Backend Development
 
@@ -86,12 +102,13 @@ A mobile focused Android PDF Utility application that allows users to select, pr
 - **Node.js**
 - **REST APIs**
 - **JWT Authentication**
-- **Vite.js**
+- **Express.js**
 
 ### Databases
 
 - **MySQL**
 - **SQLAlchemy**
+- **Sequelize**
 
 ### Mobile and Desktop Development
 
@@ -99,18 +116,20 @@ A mobile focused Android PDF Utility application that allows users to select, pr
 - **Win32 API**
 - **Windows Media Foundation**
 
-### AI and Machine Learning
+### Artificial Intelligence and Data
 
 - **LLM Integration**
 - **Gemini API**
-- **AI-powered applications**
 - **Machine Learning**
+- **Data Analytics**
+- **Data Visualisation**
 
 ### Development Tools
 
 - **Git**
 - **GitHub**
-- **VS Code**
+- **Visual Studio Code**
+- **Visual Studio**
 
 ---
 
@@ -126,9 +145,11 @@ A mobile focused Android PDF Utility application that allows users to select, pr
 
 ---
 
-## Contacts
+## Connect With Me
 
-Reach me: dinisogwabeni@gmail.com - [LinkedIn](https://linkedin.com/in/dinisogwabeni)
+- **Email:** [dinisogwabeni@gmail.com](mailto:dinisogwabeni@gmail.com) 
+- **[LinkedIn]**(https://linkedin.com/in/dinisogwabeni)
+- **[GitHub]** (https://github.com/Diniso-G)
 
 ---
 Building software, solving problems and continuously learning.
